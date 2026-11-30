@@ -13,6 +13,7 @@
     }
 
     gtag('js', new Date());
+
     gtag('config', 'G-LHMPN1D7CG');
     gtag('config', 'AW-18034717066');
   </script>
@@ -20,25 +21,23 @@
   <meta charset="UTF-8">
 
   <meta name="viewport"
-        content="width=device-width, initial-scale=1">
-
-  <meta name="theme-color" content="#001d3d">
+        content="width=device-width,
+                 initial-scale=1.0,
+                 maximum-scale=1.0,
+                 user-scalable=no">
 
   <title>Emergency Intake Request | Omaha Restoration™</title>
 
-  <meta name="robots" content="noindex,nofollow">
+  <meta name="robots" content="noindex, nofollow">
 
   <style>
 
     :root{
-      --navy:#001d3d;
-      --dark:#050a12;
-      --red:#b31919;
+      --primary:#b31919;
+      --secondary:#001d3d;
+      --black:#050505;
       --gold:#c5a059;
-      --white:#ffffff;
-      --text:#172231;
-      --muted:#647184;
-      --border:#e2e8f0;
+      --text:#1a1a1a;
       --shadow:0 30px 70px rgba(0,0,0,0.4);
     }
 
@@ -57,39 +56,22 @@
 
       background:linear-gradient(
         180deg,
-        var(--navy) 0%,
-        var(--dark) 100%
+        #001d3d 0%,
+        #000814 100%
       );
 
-      color:var(--white);
+      color:#fff;
     }
 
     .container{
-      max-width:540px;
+      max-width:500px;
       margin:0 auto;
-      padding:38px 18px;
+      padding:38px 20px;
     }
 
     .header{
       text-align:center;
       margin-bottom:28px;
-    }
-
-    .brand-header{
-      font-size:13px;
-      font-weight:900;
-      color:var(--gold);
-      letter-spacing:2px;
-      text-transform:uppercase;
-      margin-bottom:8px;
-    }
-
-    .parent-company{
-      font-size:10px;
-      color:rgba(255,255,255,0.65);
-      letter-spacing:1px;
-      text-transform:uppercase;
-      margin-bottom:24px;
     }
 
     .status-pill{
@@ -104,88 +86,69 @@
       border-radius:999px;
       margin-bottom:18px;
       text-transform:uppercase;
-      letter-spacing:1px;
     }
 
     .dot{
-      width:9px;
-      height:9px;
+      width:10px;
+      height:10px;
       background:#22c55e;
       border-radius:50%;
-      box-shadow:0 0 10px #22c55e;
+      box-shadow:0 0 12px #22c55e;
     }
 
     h1{
-      font-size:clamp(32px,8vw,42px);
+      font-size:38px;
       font-weight:900;
-      letter-spacing:-1.8px;
-      margin:8px 0 14px;
-      line-height:1.05;
+      letter-spacing:-2px;
+      margin:8px 0;
+      line-height:1;
     }
 
     .sub{
-      font-size:15px;
-      color:rgba(255,255,255,0.8);
-      line-height:1.7;
+      font-size:16px;
+      color:rgba(255,255,255,0.76);
+      line-height:1.5;
       margin:0;
     }
 
     .intake-card{
-      background:var(--white);
+      background:#fff;
       color:var(--text);
       border-radius:24px;
-      padding:30px 24px;
+      padding:32px 24px;
       box-shadow:var(--shadow);
-      border:1px solid var(--gold);
-    }
-
-    .section-title{
-      font-size:17px;
-      font-weight:900;
-      color:var(--navy);
-      margin:0 0 8px;
-    }
-
-    .required-note{
-      font-size:12px;
-      color:var(--muted);
-      line-height:1.6;
-      margin:0 0 24px;
-    }
-
-    .required{
-      color:var(--red);
+      border:1px solid rgba(197,160,89,0.35);
     }
 
     .form-group{
-      margin-bottom:20px;
+      margin-bottom:19px;
     }
 
     label{
       display:block;
-      font-size:12px;
-      font-weight:800;
+      font-size:11px;
+      font-weight:900;
       text-transform:uppercase;
-      color:var(--navy);
+      color:#8a6d3b;
       margin-bottom:9px;
-      letter-spacing:0.6px;
+      letter-spacing:1px;
     }
 
     input,
     select,
     textarea{
       width:100%;
-      padding:16px;
-      border-radius:12px;
-      border:1px solid var(--border);
-      background:#f8fafc;
-      color:var(--text);
+      padding:17px;
+      border-radius:14px;
+      border:1px solid #e7e7e7;
+      background:#f9f9f9;
+      color:#111;
       font-size:16px;
       font-family:inherit;
     }
 
     textarea{
-      min-height:125px;
+      min-height:105px;
       resize:vertical;
     }
 
@@ -195,145 +158,78 @@
       outline:none;
       border-color:var(--gold);
       background:#fff;
-      box-shadow:0 0 0 4px rgba(197,160,89,0.15);
-    }
-
-    .field-note{
-      display:block;
-      font-size:12px;
-      color:var(--muted);
-      line-height:1.5;
-      margin-top:7px;
+      box-shadow:0 0 0 4px rgba(197,160,89,0.12);
     }
 
     .check-box{
       display:flex;
       align-items:flex-start;
       gap:12px;
-      margin:18px 0;
-      padding:16px;
-      background:#f8fafc;
-      border:1px solid var(--border);
-      border-radius:12px;
-      cursor:pointer;
-      text-transform:none;
-      letter-spacing:normal;
+      margin:24px 0;
+      padding:17px;
+      background:#fff9f9;
+      border:1px solid #fee2e2;
+      border-radius:14px;
     }
 
     .check-box input{
-      width:22px;
-      height:22px;
+      width:24px;
+      height:24px;
       flex-shrink:0;
-      margin:2px 0 0;
-      accent-color:var(--navy);
+      margin-top:2px;
+      accent-color:var(--primary);
     }
 
     .check-box span{
-      font-size:13px;
-      font-weight:600;
-      color:var(--text);
-      line-height:1.65;
-    }
-
-    .check-box a{
-      color:var(--navy);
-      font-weight:800;
-    }
-
-    .contact-notice{
-      background:#f8fafc;
-      border:1px solid var(--border);
-      border-left:4px solid var(--gold);
-      border-radius:10px;
-      padding:16px;
-      margin:24px 0;
-      font-size:13px;
-      color:var(--text);
-      line-height:1.7;
+      font-size:14px;
+      font-weight:700;
+      color:#333;
+      line-height:1.45;
     }
 
     button{
       width:100%;
-      background:var(--navy);
-      color:var(--gold);
-      padding:20px 16px;
-      border-radius:12px;
-      border:2px solid var(--gold);
-      font-size:15px;
+      background:var(--primary);
+      color:white;
+      padding:22px;
+      border-radius:14px;
+      border:none;
+      font-size:19px;
       font-weight:900;
       text-transform:uppercase;
-      letter-spacing:1.3px;
+      letter-spacing:1.2px;
       cursor:pointer;
-      transition:0.2s ease;
-    }
-
-    button:hover{
-      background:var(--gold);
-      color:var(--navy);
-    }
-
-    button:disabled{
-      opacity:0.65;
-      cursor:not-allowed;
+      box-shadow:0 15px 35px rgba(179,25,25,0.3);
     }
 
     .small-note{
       text-align:center;
-      font-size:11px;
-      color:var(--muted);
-      margin-top:18px;
-      line-height:1.6;
-    }
-
-    .safety-notice{
-      margin-top:24px;
-      padding:16px;
-      background:rgba(255,255,255,0.06);
-      border:1px solid rgba(255,255,255,0.12);
-      border-radius:12px;
       font-size:12px;
-      color:rgba(255,255,255,0.85);
-      line-height:1.7;
-      text-align:center;
+      color:#999;
+      margin-top:18px;
+      font-weight:700;
+      line-height:1.5;
     }
 
     .footer-note{
       font-size:11px;
-      color:rgba(255,255,255,0.7);
+      color:rgba(255,255,255,0.5);
       text-align:center;
-      margin-top:28px;
+      margin-top:36px;
       line-height:1.8;
-    }
-
-    .footer-links{
-      display:flex;
-      flex-wrap:wrap;
-      justify-content:center;
-      gap:16px;
-      margin-top:20px;
-    }
-
-    .footer-links a{
-      color:var(--gold);
-      font-size:11px;
-      text-decoration:none;
-      font-weight:700;
+      max-width:420px;
+      margin-left:auto;
+      margin-right:auto;
     }
 
     footer{
       text-align:center;
       margin-top:24px;
-      padding-bottom:20px;
+      padding-bottom:36px;
       font-size:10px;
       color:var(--gold);
       font-weight:900;
-      letter-spacing:1.5px;
-    }
-
-    @media(max-width:400px){
-      .intake-card{
-        padding:26px 18px;
-      }
+      letter-spacing:2px;
     }
 
   </style>
@@ -342,48 +238,26 @@
 
 <body>
 
-  <main class="container">
+  <div class="container">
 
-    <header class="header">
-
-      <div class="brand-header">
-        Omaha Restoration™
-      </div>
-
-      <div class="parent-company">
-        Operated by Murrays Empire LLC
-      </div>
+    <div class="header">
 
       <div class="status-pill">
-        <span class="dot" aria-hidden="true"></span>
-        Accepting Service Requests
+        <span class="dot"></span>
+        Intake Line Active
       </div>
 
       <h1>Request Help</h1>
 
       <p class="sub">
-        Tell us about your situation so we can review
-        your request and work to connect you with an
-        appropriate independent contractor.
+        Submit the details below so your request can be reviewed and routed.
       </p>
 
-    </header>
+    </div>
 
     <div class="intake-card">
 
-      <h2 class="section-title">
-        Emergency Service Request
-      </h2>
-
-      <p class="required-note">
-        All fields marked with an asterisk
-        (<span class="required">*</span>)
-        are required before submitting.
-      </p>
-
-      <form id="intakeForm"
-            action="https://api.web3forms.com/submit"
-            method="POST">
+      <form action="https://api.web3forms.com/submit" method="POST">
 
         <input type="hidden"
                name="access_key"
@@ -401,50 +275,22 @@
                name="redirect"
                value="https://omaharestoration.store/connection-confirmed.html">
 
-        <input type="checkbox"
-               name="botcheck"
-               style="display:none"
-               tabindex="-1"
-               autocomplete="off">
-
-        <!-- ZIP CODE -->
-
         <div class="form-group">
-
-          <label for="zip">
-            Property ZIP Code
-            <span class="required">*</span>
-          </label>
+          <label>ZIP Code</label>
 
           <input type="text"
-                 id="zip"
                  name="ZIP_Code"
-                 placeholder="Enter 5-digit ZIP code"
-                 inputmode="numeric"
-                 autocomplete="postal-code"
-                 pattern="[0-9]{5}"
-                 maxlength="5"
-                 title="Enter a valid 5-digit ZIP code."
+                 placeholder="Enter ZIP Code"
                  required>
-
         </div>
-
-        <!-- SERVICE TYPE -->
 
         <div class="form-group">
 
-          <label for="issue">
-            Service Needed
-            <span class="required">*</span>
-          </label>
+          <label>Damage Type</label>
 
-          <select id="issue"
-                  name="Issue_Type"
-                  required>
+          <select name="Issue_Type" required>
 
-            <option value="" disabled selected>
-              Select service category...
-            </option>
+            <option value="">Select Category...</option>
 
             <option value="Water Damage / Flood">
               Water Damage / Flood
@@ -462,157 +308,58 @@
               Mold Remediation
             </option>
 
-            <option value="Fire / Smoke Damage">
-              Fire / Smoke Damage
-            </option>
-
-            <option value="Storm Damage">
-              Storm Damage
-            </option>
-
             <option value="Other Emergency">
               Other Emergency
             </option>
 
-            <option value="Unsure / Need Assistance">
-              Not Sure — Need Assistance
-            </option>
-
           </select>
 
         </div>
 
-        <!-- URGENCY -->
-
         <div class="form-group">
 
-          <label for="urgency">
-            How Urgent Is Your Request?
-            <span class="required">*</span>
-          </label>
-
-          <select id="urgency"
-                  name="Urgency_Level"
-                  required>
-
-            <option value="" disabled selected>
-              Select urgency level...
-            </option>
-
-            <option value="Immediate">
-              Immediate — Issue is happening now
-            </option>
-
-            <option value="Today">
-              Service needed today
-            </option>
-
-            <option value="Within 24-48 Hours">
-              Within 24–48 hours
-            </option>
-
-            <option value="Within One Week">
-              Within one week
-            </option>
-
-            <option value="Flexible">
-              Flexible / Planning ahead
-            </option>
-
-          </select>
-
-        </div>
-
-        <!-- FULL NAME -->
-
-        <div class="form-group">
-
-          <label for="fullName">
-            Full Name
-            <span class="required">*</span>
-          </label>
+          <label>Full Name</label>
 
           <input type="text"
-                 id="fullName"
                  name="Full_Name"
-                 placeholder="First and last name"
-                 autocomplete="name"
-                 maxlength="100"
+                 placeholder="Full Name"
                  required>
 
         </div>
 
-        <!-- PHONE NUMBER -->
-
         <div class="form-group">
 
-          <label for="phone">
-            Phone Number
-            <span class="required">*</span>
-          </label>
+          <label>Phone Number</label>
 
           <input type="tel"
-                 id="phone"
                  name="Phone_Number"
-                 placeholder="(402) 555-0123"
-                 autocomplete="tel"
-                 inputmode="tel"
-                 maxlength="25"
+                 placeholder="Direct Phone Number"
                  required>
-
-          <small class="field-note">
-            Provide a number where you can receive
-            text messages.
-          </small>
 
         </div>
 
-        <!-- EMAIL -->
-
         <div class="form-group">
 
-          <label for="email">
-            Email Address
-            <span class="required">*</span>
-          </label>
+          <label>Email Address</label>
 
           <input type="email"
-                 id="email"
                  name="Email_Address"
-                 placeholder="Enter your email address"
-                 autocomplete="email"
-                 maxlength="254"
+                 placeholder="Email Address"
                  required>
 
         </div>
 
-        <!-- DESCRIPTION -->
-
         <div class="form-group">
 
-          <label for="description">
-            Describe Your Situation
-            <span class="required">*</span>
-          </label>
+          <label>Brief Description</label>
 
-          <textarea id="description"
-                    name="Damage_Description"
-                    placeholder="What happened? What area of the property is affected, and what service do you need?"
-                    minlength="10"
-                    maxlength="3000"
+          <textarea name="Damage_Description"
+                    placeholder="Briefly describe the issue and urgency."
                     required></textarea>
-
-          <small class="field-note">
-            Please provide enough information for us
-            to understand your situation.
-            Minimum 10 characters.
-          </small>
 
         </div>
 
-        <!-- REFERRAL ACKNOWLEDGMENT -->
-
-        <label class="check-box">
+        <div class="check-box">
 
           <input type="checkbox"
                  name="Emergency_Connection_Acknowledged"
@@ -620,36 +367,45 @@
                  required>
 
           <span>
-            I understand that Omaha Restoration™
-            is a referral platform, not a contractor,
-            and does not perform physical restoration
-            work. I am requesting assistance connecting
-            with an independent contractor, subject to
-            availability.
-            <span class="required">*</span>
+            I understand Omaha Restoration™ is a referral platform,
+            not a contractor, and I am requesting connection to an
+            available independent local pro.
           </span>
 
-        </label>
+        </div>
 
-        <!-- CONTACT AUTHORIZATION -->
+        <button type="submit">
+          Submit Request
+        </button>
 
-        <label class="check-box">
+        <p class="small-note">
+          Secure intake powered by Murrays Empire LLC.
+        </p>
 
-          <input type="checkbox"
-                 name="Contact_Authorization"
-                 value="Yes"
-                 required>
+      </form>
 
-          <span>
-            I authorize Omaha Restoration™, operated
-            by Murrays Empire LLC, to contact me by
-            email or text message regarding this
-            specific service request. Message and data
-            rates may apply. This authorization does
-            not include unrelated marketing messages.
-            <span class="required">*</span>
-          </span>
+    </div>
 
-        </label>
+    <div class="footer-note">
 
-        <!-- NEXT
+      <strong>OFFICIAL DISCLOSURE:</strong>
+
+      Omaha Restoration™ is a high-speed referral platform.
+      We are not a contractor and do not perform physical restoration work.
+      All services are performed by independent local pros.
+
+    </div>
+
+    <footer>
+      © <span id="yr"></span> MURRAYS EMPIRE LLC
+    </footer>
+
+  </div>
+
+  <script>
+    document.getElementById('yr').textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
