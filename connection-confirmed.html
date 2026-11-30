@@ -1,116 +1,201 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+
+  <!-- Google Analytics + Google Ads -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-LHMPN1D7CG"></script>
+
   <script>
     window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
+
+    function gtag(){
+      dataLayer.push(arguments);
+    }
+
     gtag('js', new Date());
     gtag('config', 'G-LHMPN1D7CG');
     gtag('config', 'AW-18034717066');
   </script>
 
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>Connection Confirmed | Omaha Restoration™</title>
-  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#001d3d">
+
+  <title>Request Received | Omaha Restoration™</title>
 
   <style>
+
     :root {
-      --primary: #b31919;
-      --secondary: #001d3d;
-      --black: #050505;
-      --off-white: #fcfcfc;
+      --navy: #001d3d;
+      --dark: #050a12;
       --gold: #c5a059;
-      --text: #1a1a1a;
-      --border: rgba(0,0,0,0.08);
-      --card-shadow: 0 40px 100px rgba(0,0,0,0.6);
+      --red: #b31919;
+      --white: #ffffff;
+      --text: #172231;
+      --muted: #647184;
+      --border: #e2e8f0;
+      --green: #166534;
+    }
+
+    * {
+      box-sizing: border-box;
     }
 
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont,
+      "SF Pro Display", "Segoe UI", Roboto, sans-serif;
       margin: 0;
-      background: linear-gradient(180deg, #001d3d 0%, #000814 100%);
-      color: #fff;
+      background: linear-gradient(
+        180deg,
+        var(--navy) 0%,
+        var(--dark) 100%
+      );
+      color: var(--white);
       -webkit-font-smoothing: antialiased;
       display: flex;
       align-items: center;
       justify-content: center;
       min-height: 100vh;
-      padding: 20px;
+      min-height: 100dvh;
+      padding: 24px 18px;
       text-align: center;
     }
 
     .card {
-      max-width: 500px;
+      max-width: 520px;
       width: 100%;
-      background: #fff;
-      border-radius: 28px;
-      padding: 50px 30px;
-      box-shadow: var(--card-shadow);
+      background: var(--white);
+      border-radius: 24px;
+      padding: 42px 28px;
+      box-shadow: 0 30px 80px rgba(0,0,0,0.45);
       color: var(--text);
       border: 1px solid var(--gold);
-      position: relative;
     }
 
-    /* Match the Home Screen Pill */
+    .brand-header {
+      font-size: 13px;
+      font-weight: 900;
+      color: var(--navy);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .parent-company {
+      font-size: 10px;
+      font-weight: 600;
+      color: var(--muted);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 28px;
+    }
+
     .status-pill {
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       gap: 8px;
-      padding: 8px 16px;
+      padding: 9px 16px;
       background: #f0fdf4;
-      color: #166534;
+      color: var(--green);
       font-size: 11px;
       font-weight: 900;
       border-radius: 999px;
       margin-bottom: 24px;
-      border: 1px solid #dcfce7;
+      border: 1px solid #bbf7d0;
       text-transform: uppercase;
       letter-spacing: 1px;
     }
 
     .dot {
-      width: 10px;
-      height: 10px;
+      width: 9px;
+      height: 9px;
+      flex-shrink: 0;
       background: #22c55e;
       border-radius: 50%;
-      box-shadow: 0 0 12px #22c55e;
+      box-shadow: 0 0 10px #22c55e;
       animation: pulse 2s infinite;
     }
 
     @keyframes pulse {
-      0% { transform: scale(0.95); opacity: 0.5; }
-      50% { transform: scale(1.1); opacity: 1; }
-      100% { transform: scale(0.95); opacity: 0.5; }
+      0% {
+        transform: scale(0.95);
+        opacity: 0.5;
+      }
+
+      50% {
+        transform: scale(1.1);
+        opacity: 1;
+      }
+
+      100% {
+        transform: scale(0.95);
+        opacity: 0.5;
+      }
     }
 
     h1 {
-      font-size: 38px;
+      font-size: clamp(32px, 8vw, 42px);
       font-weight: 900;
-      margin: 0 0 16px;
-      letter-spacing: -2px;
-      color: var(--black);
-      line-height: 0.95;
+      margin: 0 0 18px;
+      letter-spacing: -1.8px;
+      color: var(--navy);
+      line-height: 1.05;
     }
 
-    p {
+    .confirmation-text {
       font-size: 16px;
-      color: #555;
-      line-height: 1.6;
-      margin: 0 0 32px;
+      color: var(--muted);
+      line-height: 1.7;
+      margin: 0 0 26px;
       font-weight: 500;
+    }
+
+    .next-steps {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 12px;
+      padding: 22px 18px;
+      margin-bottom: 24px;
+      text-align: left;
+    }
+
+    .next-steps h2 {
+      color: var(--navy);
+      font-size: 15px;
+      font-weight: 900;
+      margin: 0 0 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+    }
+
+    .next-steps p {
+      color: var(--text);
+      font-size: 15px;
+      line-height: 1.7;
+      margin: 0;
+      font-weight: 500;
+    }
+
+    .contact-notice {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.6;
+      margin: 0 0 28px;
     }
 
     .btn-return {
       display: block;
-      background: var(--black);
+      width: 100%;
+      background: var(--navy);
       color: var(--gold);
-      padding: 22px;
-      border-radius: 14px;
+      padding: 20px 16px;
+      border-radius: 12px;
       text-decoration: none;
       font-weight: 900;
-      font-size: 16px;
+      font-size: 14px;
       text-transform: uppercase;
       letter-spacing: 1.5px;
       transition: all 0.3s ease;
@@ -119,51 +204,126 @@
 
     .btn-return:hover {
       background: var(--gold);
-      color: var(--black);
+      color: var(--navy);
       transform: translateY(-2px);
     }
 
+    .btn-return:focus-visible {
+      outline: 3px solid var(--navy);
+      outline-offset: 4px;
+    }
+
     .footer-note {
-      margin-top: 30px;
+      margin-top: 28px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
       font-size: 11px;
-      color: #999;
-      line-height: 1.6;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
+      color: var(--muted);
+      line-height: 1.7;
+      font-weight: 500;
     }
 
     .brand-tag {
-      margin-top: 20px;
-      font-size: 10px;
-      color: var(--gold);
+      margin-top: 22px;
+      font-size: 11px;
+      color: #927035;
       font-weight: 900;
       letter-spacing: 2px;
     }
+
+    @media (max-width: 400px) {
+      .card {
+        padding: 32px 20px;
+      }
+
+      .status-pill {
+        font-size: 10px;
+        padding: 9px 12px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .dot {
+        animation: none;
+      }
+
+      .btn-return {
+        transition: none;
+      }
+    }
+
   </style>
 </head>
 
 <body>
 
-  <div class="card">
-    <div class="status-pill"><span class="dot"></span> Lead Logged & Transmitted</div>
+  <main class="card">
 
-    <h1>Request Confirmed.</h1>
-
-    <p>
-      Your emergency intake has been successfully routed through our network. 
-      <br><br>
-      <strong>Next Steps:</strong> An available independent contractor will review your details and contact you directly via the phone number provided if they can assist.
-    </p>
-
-    <a class="btn-return" href="/">Return to Home Screen</a>
-
-    <div class="footer-note">
-      <strong>Disclosure:</strong> Omaha Restoration™ is a referral platform operated by Murrays Empire LLC. We do not perform physical restoration work.
+    <div class="brand-header">
+      Omaha Restoration™
     </div>
 
-    <div class="brand-tag">OMAHA RESTORATION™</div>
-  </div>
+    <div class="parent-company">
+      Operated by Murrays Empire LLC
+    </div>
+
+    <div class="status-pill" role="status">
+      <span class="dot" aria-hidden="true"></span>
+      Request Successfully Received
+    </div>
+
+    <h1>Request Received.</h1>
+
+    <p class="confirmation-text">
+      Thank you for contacting Omaha Restoration™.
+      Your emergency service request has been
+      successfully received.
+    </p>
+
+    <section class="next-steps">
+
+      <h2>What Happens Next?</h2>
+
+      <p>
+        A representative from Omaha Restoration™
+        will contact you via <strong>email or text message</strong>
+        using the contact information you provided
+        to gather additional details about your
+        situation and determine what services are needed.
+        <br><br>
+        We will then work to connect you with an
+        appropriate independent contractor,
+        subject to availability.
+      </p>
+
+    </section>
+
+    <p class="contact-notice">
+      Please monitor your email and text messages
+      for further communication regarding your
+      service request.
+    </p>
+
+    <a class="btn-return" href="/">
+      Return to Homepage
+    </a>
+
+    <div class="footer-note">
+      <strong>Disclosure:</strong>
+      Omaha Restoration™ is an independent contractor
+      referral platform operated by Murrays Empire LLC.
+      We do not perform physical restoration work.
+      Submission of a service request does not guarantee
+      contractor availability, acceptance, or service.
+      Any services are arranged directly between
+      the customer and the independent contractor.
+    </div>
+
+    <div class="brand-tag">
+      OMAHA RESTORATION™
+    </div>
+
+  </main>
 
 </body>
 </html>
