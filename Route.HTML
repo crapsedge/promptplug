@@ -344,7 +344,8 @@
 
           <input type="email"
                  name="Email_Address"
-                 placeholder="Email Address">
+                 placeholder="Email Address"
+                 required>
 
         </div>
 
@@ -353,7 +354,8 @@
           <label>Brief Description</label>
 
           <textarea name="Damage_Description"
-                    placeholder="Briefly describe the issue and urgency."></textarea>
+                    placeholder="Briefly describe the issue and urgency."
+                    required></textarea>
 
         </div>
 
@@ -403,6 +405,44 @@
   <script>
     document.getElementById('yr').textContent =
       new Date().getFullYear();
+
+    // Prevent required text fields from containing only blank spaces.
+    const intakeForm = document.querySelector('.intake-card form');
+
+    const requiredTextFields = intakeForm.querySelectorAll(
+      'input[type="text"][required], ' +
+      'input[type="tel"][required], ' +
+      'input[type="email"][required], ' +
+      'textarea[required]'
+    );
+
+    function validateField(field){
+      if(field.value.trim() === ''){
+        field.setCustomValidity('Please complete this required field.');
+      }else{
+        field.setCustomValidity('');
+      }
+    }
+
+    requiredTextFields.forEach(function(field){
+      field.addEventListener('input', function(){
+        validateField(field);
+      });
+    });
+
+    intakeForm.addEventListener('submit', function(event){
+
+      requiredTextFields.forEach(function(field){
+        field.value = field.value.trim();
+        validateField(field);
+      });
+
+      if(!intakeForm.checkValidity()){
+        event.preventDefault();
+        intakeForm.reportValidity();
+      }
+
+    });
   </script>
 
 </body>
